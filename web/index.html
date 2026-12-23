@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Near Miss: how people get hurt at work, and how not to</title>
+<meta name="description" content="751,769 real injury reports turned into a safety card, a rate check and a training course for any industry.">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="course.css">
+</head>
+<body>
+<header><p class="brand">Near Miss</p><nav aria-label="Sections"><a href="#card">Safety card</a><a href="#rate">Your rate</a><a href="#report">Write it up</a><a href="#course-maker">Make the course</a></nav></header>
+<main>
+<section id="card" class="sheet"><h1><label for="industry">How people get hurt in</label> <select id="industry"></select></h1><p id="lead"></p><div id="panels"></div>
+<div class="shift"><div><h2>When in the shift?</h2><p id="shift-note"></p></div><div id="shift"></div></div></section>
+<section id="rate" class="sheet two"><div><h2>How does your workplace compare?</h2><p>Injury rates are counted per 100 full-time workers a year, so sites of any size can be compared.</p>
+<form id="rate-form"><label>Recordable injuries this year<input name="cases" type="number" min="0" step="1" value="6"></label><label>Of those, with days away or lighter duty<input name="serious" type="number" min="0" step="1" value="3"></label><label>Hours everyone worked<input name="hours" type="number" min="1" step="1000" value="250000"></label></form></div><div id="rate-out" aria-live="polite"></div></section>
+<section id="report" class="sheet two"><div><h2>Write up what happened</h2><p>Keep asking why until you reach something you can change. Blaming a person is never the last answer.</p>
+<form id="report-form"><label>What happened, in one sentence<textarea name="what" rows="2" placeholder="A picker slipped on hydraulic oil near dock 4 and hurt a wrist"></textarea></label><div id="whys"></div><fieldset><legend>What will you change?</legend><div id="fixes"></div><button type="button" id="add-fix">Add another fix</button></fieldset></form></div>
+<div><div id="report-out" class="paper"></div><p class="row"><button id="print" type="button">Print or save as PDF</button><button id="csv" type="button">Download fixes as CSV</button></p></div></section>
+<section id="course-maker" class="sheet two"><div><h2 id="course-title"></h2><p>The five-minute course uses the four most common causes in this industry, with its own numbers. The download is a SCORM 1.2 package, the format most learning platforms accept, Moodle and Cornerstone included.</p>
+<p class="row"><button id="download" type="button" class="main">Download the course</button><button id="restart" type="button">Restart preview</button></p><h3>What the learning platform records</h3><ol id="wire" aria-live="off"></ol></div><div class="preview" id="preview"></div></section>
+<section class="notes"><p id="method"></p><p>Source: OSHA Injury Tracking Application, 2024 case reports, and OSHA Severe Injury Reports, 2015 to 2025. US government data. Company names, places and the written descriptions are not stored on this site. This is general guidance; your own site rules and local law come first.</p></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
